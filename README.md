@@ -85,7 +85,7 @@ lead-time issues occur. This dashboard answers those questions in one view.
 ## Files
 - `Supply_Chain_Project.pbix`: the Power BI report
 - `supply_chain_data.csv`: the dataset
-- `dashboard.png`: a screenshot of the dashboard (add this)
+- `dashboard.png`:screenshot(https://github.com/mayureshkamthe2k-ship-it/Supply-Chain-Analysis/blob/main/Screenshot%202026-12-12%20190246.png).
 
 
 
